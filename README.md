@@ -1,6 +1,9 @@
 # AI Sector Analysis: Saudi Arabia vs. Global Markets
 
 **Data Visualization & Storytelling — SDAIA Academy**
+## Live Demo
+
+[View Interactive Dashboard](https://abdullahali-mis.github.io/AI-Sector-Analysis-Saudi-Arabia-vs.-Global-Markets/)
 
 ## Project Overview
 
